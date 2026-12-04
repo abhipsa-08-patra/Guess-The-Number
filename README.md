@@ -23,4 +23,5 @@ How to Run
 3. Open index.html in your browser.
 
 Author
+
 Created as a personal web development project.
